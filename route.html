@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Boat Crew</title>
+</head>
+<body>
+
+    <!-- Story Line 1 -->
+    <div id="crewDiv">
+        <h3>Crew Members</h3>
+        <ul id="crewList">
+            <li>Jack</li>
+            <li>Alice</li>
+            <li>Tom</li>
+            <li>Emma</li>
+        </ul>
+    </div>
+
+    <!-- Story Line 2 -->
+    <button onclick="showJackRoute()">Ask Jack</button>
+    <button onclick="showAliceRoute()">Ask Alice</button>
+
+    <p id="route"></p>
+
+    <script>
+        function showJackRoute() {
+            document.getElementById("route").innerText =
+                "Jack says: Take the northern route through the island.";
+        }
+
+        function showAliceRoute() {
+            document.getElementById("route").innerText =
+                "Alice says: Follow the eastern route near the lighthouse.";
+        }
+    </script>
+
+</body>
+</html>
